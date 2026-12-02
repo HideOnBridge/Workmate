@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>Workmate</string>
+	<key>CFBundleExecutable</key>
+	<string>Workmate</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.example.workmate</string>
+	<key>CFBundleName</key>
+	<string>Workmate</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>6.0.4</string>
+	<key>CFBundleVersion</key>
+	<string>21</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.health-fitness</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>15.0</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>Workmate</string>
+	<key>NSUserNotificationUsageDescription</key>
+	<string>Workmate 使用通知提醒你喝水、走动和放松眼睛。</string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>Workmate 仅以只读方式查看你的今日日程，用于在会议开始前提醒喝水并在开会期间自动静默。</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>Workmate 仅以只读方式查看你的今日日程，用于在会议开始前提醒喝水并在开会期间自动静默。</string>
+</dict>
+</plist>

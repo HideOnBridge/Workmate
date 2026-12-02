@@ -1,0 +1,78 @@
+/* Retro Famicom / Arcade classic styling, balanced for light and dark macOS themes. */
+.retro-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.retro-bezel {
+  position: relative;
+  padding: 6px;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #2b2328, #19151a);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  border: 2px solid #57252c;
+  max-width: 100%;
+}
+
+html[data-theme=light] .retro-bezel {
+  border-color: #b43934;
+  box-shadow: 0 10px 26px rgba(130, 35, 32, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+.retro-bezel canvas {
+  margin: 0;
+  border-radius: 10px;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  background: #0d111a;
+  max-height: calc(100vh - 280px);
+}
+
+.retro-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  width: 100%;
+  max-width: 736px;
+}
+
+.retro-bar button {
+  min-width: 48px;
+  min-height: 36px;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 9px;
+  user-select: none;
+  touch-action: manipulation;
+}
+
+.retro-bar button.retro-btn-action {
+  background: color-mix(in srgb, #c83e37 16%, var(--panel));
+  border-color: color-mix(in srgb, #c83e37 45%, var(--line));
+}
+
+.retro-bar button.retro-btn-special {
+  background: color-mix(in srgb, #d49422 20%, var(--panel));
+  border-color: color-mix(in srgb, #d49422 50%, var(--line));
+}
+
+.retro-bar button.retro-btn-sfx {
+  margin-left: auto;
+  font-size: 12px;
+  padding: 6px 10px;
+  color: var(--muted);
+}
+
+.retro-keys-hint {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 0;
+  text-align: center;
+  line-height: 1.5;
+}

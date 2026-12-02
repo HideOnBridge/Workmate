@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Workmate 休息小游戏</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="puzzle.css">
+  <link rel="stylesheet" href="arcade.css">
+  <link rel="stylesheet" href="brain.css">
+  <link rel="stylesheet" href="mystery.css">
+  <link rel="stylesheet" href="survival.css">
+  <link rel="stylesheet" href="stealth.css">
+  <link rel="stylesheet" href="retro.css">
+  <script defer src="runtime.js"></script>
+  <script defer src="puzzle.js"></script>
+  <script defer src="arcade.js"></script>
+  <script defer src="brain.js"></script>
+  <script defer src="mystery.js"></script>
+  <script defer src="survival.js"></script>
+  <script defer src="stealth.js"></script>
+  <script defer src="retro-core.js"></script>
+  <script defer src="retro-contra.js"></script>
+  <script defer src="retro-island.js"></script>
+  <script defer src="retro-brawler.js"></script>
+  <script defer src="retro-battlecity.js"></script>
+  <script defer src="retro-plumber.js"></script>
+  <script defer src="shell.js"></script>
+</head>
+<body>
+  <header>
+    <p id="instructions"></p>
+    <div class="hud">
+      <span id="score">本局 0</span><span id="best">最佳 0</span>
+      <span id="clock">03:00 后休息</span>
+      <span id="save-status" role="status"></span>
+      <div class="spacer"></div>
+      <button id="instructions-toggle" aria-controls="instructions" aria-expanded="false" hidden>操作说明</button>
+      <button id="pause">暂停</button><button id="restart">重开</button>
+    </div>
+    <p id="status" role="status"></p>
+  </header>
+  <main id="stage"><div id="game" class="game-content"></div></main>
+  <div id="overlay" hidden>
+    <section class="overlay-card" role="dialog" aria-modal="true" aria-labelledby="overlay-title">
+      <div class="overlay-icon">☕</div>
+      <h1 id="overlay-title">游戏已暂停</h1><p id="overlay-detail"></p>
+      <button id="continue" class="primary">继续游戏</button>
+      <button id="view-result" hidden>查看结局与复盘</button>
+      <button id="cancel-restart" hidden>保留进度</button>
+      <button id="leave">返回游戏厅</button>
+    </section>
+  </div>
+  <footer>离线游玩 · P 暂停 / 继续 · Esc 暂停 · 切换应用自动暂停</footer>
+</body>
+</html>

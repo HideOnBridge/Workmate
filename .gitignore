@@ -1,0 +1,10 @@
+/.build/
+/build/
+/.swiftpm/
+/DerivedData/
+.DS_Store
+*.xcuserstate
+xcuserdata/
+/.agents/
+/AGENTS.md
+*.dmg
